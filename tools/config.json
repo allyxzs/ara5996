@@ -1,0 +1,33 @@
+{
+ "n": 5996,
+ "name": "Life in the Countryside Organizer",
+ "function": "Town shopping list for the countryside",
+ "palette": "#50fa7b",
+ "layout": "field",
+ "port": 59960,
+ "defaults": [
+  54.0,
+  13.5,
+  2.0,
+  10.0
+ ],
+ "result": [
+  40.5,
+  4.05,
+  33.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (countryside week tasks)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M20 62 L60 28 L100 62 M32 54 v42 h56 V54 M52 96 V72 h16 v24\" fill=\"none\" stroke=\"#50fa7b\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+}
